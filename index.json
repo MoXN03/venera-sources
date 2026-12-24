@@ -1,0 +1,23 @@
+[
+  {
+    "name": "禁漫天堂",
+    "fileName": "scripts/jm.js",
+    "key": "jm",
+    "version": "1.6.0",
+    "description": "禁漫天堂漫画源（VeneraNext 适配）：自动刷新 API 线路与图床、图片解密、详情编号、注册入口、签到与收藏"
+  },
+  {
+    "name": "Picacg",
+    "fileName": "scripts/picacg.js",
+    "key": "picacg",
+    "version": "1.1.2",
+    "description": "哔咔漫画源：统一请求层、401 自动重登、API 地址自动检测回退、详情编号、idMatch/link"
+  },
+  {
+    "name": "Manga18.Club",
+    "fileName": "scripts/manga18club.js",
+    "key": "manga18club",
+    "version": "1.1.1",
+    "description": "Manga18.Club 漫画源：Cloudflare 验证、搜索/分类、章节图片解码、评论、登录（WebView）与收藏"
+  }
+]
