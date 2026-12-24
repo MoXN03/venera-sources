@@ -1,4 +1,4 @@
-# VeneraNext 漫画源（私有）
+# VeneraNext 漫画源
 
 适用于 [VeneraNext](https://github.com/CyrilPeng/Venera-Next) 的三个优化/自制漫画源。
 
@@ -39,11 +39,18 @@
 
 ## 在 VeneraNext 中使用
 
-1. 打开 VeneraNext → 漫画源 → **添加来源** → 选择本机文件（或粘贴内容）→ 选 `scripts/xxx.js` → **安装漫画源**。
-2. 三个源的 `key` 分别是 `jm` / `picacg` / `manga18club`；若之前装过同名 key 的源，安装会覆盖更新。
-3. 本仓库是 **Private**：`raw.githubusercontent.com` 的链接需要凭据，VeneraNext 不能直接在线订阅本仓库的 `index.json`。
-   要在线订阅时，请把仓库改为 Public（之后可用 `https://raw.githubusercontent.com/MoXN03/venera-sources/main/index.json` 作为源仓库地址），
-   或者继续用本地文件导入。
+### 在线订阅（推荐）
+
+在 VeneraNext 的「漫画源 → 源仓库」里添加下面这个地址（仓库已设为 Public，可直接访问）：
+
+```
+https://raw.githubusercontent.com/MoXN03/venera-sources/main/index.json
+```
+
+添加后从源仓库列表里选择需要的源安装即可，之后可通过「检查更新」跟随本仓库更新。
+
+也可以本地导入：打开 VeneraNext → 漫画源 → **添加来源** → 选择本机文件（或粘贴内容）→ 选 `scripts/xxx.js` → **安装漫画源**。
+三个源的 `key` 分别是 `jm` / `picacg` / `manga18club`；若之前装过同名 key 的源，安装会覆盖更新。
 
 ### 首次使用提示
 
